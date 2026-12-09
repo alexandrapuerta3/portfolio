@@ -1,0 +1,21 @@
+# Secretos y configuración local (este proyecto no los necesita, pero por si acaso)
+.env
+.env.*
+*.pem
+*.key
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependencias y temporales
+node_modules/
+*.log
+*.tmp
+
+# Fotos originales sin optimizar (solo se publica la versión reducida de public/img)
+*.png
+!public/img/*.png
